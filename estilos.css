@@ -1,0 +1,130 @@
+
+body{
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+margin: 0;
+padding: 20px;
+}
+
+.contenedor{
+max-width: 850px;
+margin: auto;
+background-color: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h1, h2{
+text-align: center;
+color: #333;
+}
+
+.campo{
+margin-bottom: 15px;
+}
+
+label{
+display: block;
+margin-bottom: 5px;
+font-weight: bold;
+}
+
+input{
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+box-sizing: border-box;
+}
+
+/* TABLA FORMULARIO */
+
+.tabla-formulario{
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+
+.tabla-formulario th,
+.tabla-formulario td{
+border: 1px solid #ccc;
+padding: 10px;
+text-align: center;
+}
+
+.tabla-formulario th{
+background-color: #2563eb;
+color: white;
+}
+
+.tabla-formulario input{
+width: 95%;
+padding: 8px;
+}
+
+/* BOTÓN */
+
+button{
+width: 100%;
+padding: 12px;
+margin-top: 20px;
+border: none;
+border-radius: 5px;
+background-color: #2563eb;
+color: white;
+font-size: 16px;
+cursor: pointer;
+}
+
+button:hover{
+background-color: #1d4ed8;
+}
+
+/* MENSAJES DE ERROR */
+
+#errores{
+color: red;
+margin-top: 15px;
+font-weight: bold;
+}
+
+/* RESULTADO */
+
+#resultado{
+margin-top: 25px;
+border-radius: 10px;
+overflow-x: auto;
+}
+
+/* TABLA RESULTADOS */
+
+#resultado table{
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+background-color: white;
+}
+
+#resultado th,
+#resultado td{
+border: 1px solid #ccc;
+padding: 10px;
+text-align: center;
+}
+
+#resultado th{
+background-color: #2563eb;
+color: white;
+}
+
+/* RESUMEN FINAL */
+
+.resumen{
+margin-top: 20px;
+background-color: white;
+color: black;
+padding: 15px;
+border-radius: 8px;
+font-size: 16px;
+}
